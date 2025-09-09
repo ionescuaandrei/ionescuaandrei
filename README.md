@@ -3,7 +3,7 @@
 🌐 LinkedIn: <a href="https://www.linkedin.com/in/ionescuaandrei/" target="_blank">Connect with me</a> <br>
 🚀 Working on: <a href="https://github.com/ionescuaandrei/rust-backend" target="_blank">Rust Task Manager</a> <br>
 👨‍💻 ID CREW Team: Building innovative solutions <br>
-🌐 Portfolio: <a href="https://ionescuanrei.tech" target="_blank">ionescuandrei.tech</a> <br>
+🌐 Portfolio: <a href="https://ionescuandrei.tech" target="_blank">ionescuandrei.tech</a> <br>
 📧 Reach me: andreiionescu750@gmail.com <br>
 📄 My CV: <a href="https://drive.google.com/file/d/15gLwZRW32PRjeaIBrQRxquyyZesSLjHI/view?usp=drive_link" target="_blank">Ionescu Andrei CV</a> <br>
 ⚡ Quick Facts:
