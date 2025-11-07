@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ionescuaandrei&label=Profile%20views&color=0e75b6&style=flat" alt="ionescuaandrei" /> </p>
 
-- 🔭 I’m currently working at [DeepStash](https://deepstash.com/)
+- 🔭 I’m currently working at [Deepstash](https://deepstash.com/)
 
 - 🌱 I’m currently learning **Rust**
 
