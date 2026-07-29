@@ -48,19 +48,19 @@ At [Smartheads](https://smartheads.app/), I develop and maintain mobile applicat
 
 <p>
   <a href="https://deepstash.com/">
-    <img src="https://img.shields.io/badge/Deepstash-Mobile_App-6C5CE7?style=for-the-badge" alt="Deepstash" />
+    <img src="https://img.shields.io/badge/Deepstash-Mobile_App-F2402E?style=for-the-badge" alt="Deepstash" />
   </a>
   <a href="https://learnpaladin.com/">
-    <img src="https://img.shields.io/badge/Paladin-Mobile_App-111111?style=for-the-badge" alt="Paladin" />
+    <img src="https://img.shields.io/badge/Paladin-Mobile_App-EB7A13?style=for-the-badge" alt="Paladin" />
   </a>
   <a href="https://dilemmo.app/">
-    <img src="https://img.shields.io/badge/Dilemmo-Mobile_App-FF6B6B?style=for-the-badge" alt="Dilemmo" />
+    <img src="https://img.shields.io/badge/Dilemmo-Mobile_App-039D68?style=for-the-badge" alt="Dilemmo" />
   </a>
   <a href="https://empirioapp.com/">
-    <img src="https://img.shields.io/badge/Empirio-Mobile_App-4ECDC4?style=for-the-badge" alt="Empirio" />
+    <img src="https://img.shields.io/badge/Empirio-Mobile_App-F5B320?style=for-the-badge" alt="Empirio" />
   </a>
   <a href="https://protocol-app.net/">
-    <img src="https://img.shields.io/badge/Protocol-Mobile_App-2D3436?style=for-the-badge" alt="Protocol" />
+    <img src="https://img.shields.io/badge/Protocol-Mobile_App-4087FD?style=for-the-badge" alt="Protocol" />
   </a>
 </p>
 
