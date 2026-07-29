@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Andrei 👋
+# Hi, I'm Andrei Ionescu 👋
 
 ### Mobile Engineer · Startup Founder · Computer Engineering Student
 
@@ -34,8 +34,8 @@ I build mobile-first products using **React Native**, **Expo**, and **TypeScript
 
 * 📱 Mobile Engineer at [Smartheads](https://smartheads.app/)
 * 🚀 Building my own startup, [BidUp](https://bidup.store/), an auction marketplace
-* 🎓 Computer Engineering student at **UNSTPB – FILS**
-* 👨‍🏫 Teaching Assistant
+* 🎓 Computer Engineering student at **UNSTPB**
+* 👨‍🏫 Teaching Assistant at **Faculty of Automatic Control & Computer Science**
 * 🧠 Interested in mobile architecture, product engineering, startups, and scalable applications
 * 🦀 Currently exploring Rust and systems programming
 * 🤝 Open to collaborating on mobile and web products
