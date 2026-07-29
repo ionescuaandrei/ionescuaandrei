@@ -2,9 +2,9 @@
 
 # Hi, I'm Andrei 👋
 
-### Mobile Engineer · Computer Engineering Student · Teaching Assistant
+### Mobile Engineer · Startup Founder · Computer Engineering Student
 
-I build mobile-first products using **React Native**, **Expo**, and **TypeScript**, with experience across backend development, cloud services, and product engineering.
+I build mobile-first products using **React Native**, **Expo**, and **TypeScript**, with experience across product development, backend systems, cloud infrastructure, and mobile architecture.
 
 <p>
   <a href="https://ionescuandrei.tech">
@@ -32,14 +32,50 @@ I build mobile-first products using **React Native**, **Expo**, and **TypeScript
 
 ## About me
 
-* 📱 Mobile Engineer at [Deepstash](https://deepstash.com/)
+* 📱 Mobile Engineer at [Smartheads](https://smartheads.app/)
+* 🚀 Building my own startup, [BidUp](https://bidup.store/), an auction marketplace
 * 🎓 Computer Engineering student at **UNSTPB – FILS**
 * 👨‍🏫 Teaching Assistant
-* 🚀 Interested in mobile architecture, product engineering, and scalable applications
+* 🧠 Interested in mobile architecture, product engineering, startups, and scalable applications
 * 🦀 Currently exploring Rust and systems programming
 * 🤝 Open to collaborating on mobile and web products
-* 🌐 Explore my projects at [ionescuandrei.tech](https://ionescuandrei.tech/)
+* 🌐 Explore my work at [ionescuandrei.tech](https://ionescuandrei.tech/)
 * 📫 Reach me at [contact@ionescuandrei.tech](mailto:contact@ionescuandrei.tech)
+
+## What I work on
+
+At [Smartheads](https://smartheads.app/), I develop and maintain mobile applications used by people around the world.
+
+<p>
+  <a href="https://deepstash.com/">
+    <img src="https://img.shields.io/badge/Deepstash-Mobile_App-6C5CE7?style=for-the-badge" alt="Deepstash" />
+  </a>
+  <a href="https://learnpaladin.com/">
+    <img src="https://img.shields.io/badge/Paladin-Mobile_App-111111?style=for-the-badge" alt="Paladin" />
+  </a>
+  <a href="https://dilemmo.app/">
+    <img src="https://img.shields.io/badge/Dilemmo-Mobile_App-FF6B6B?style=for-the-badge" alt="Dilemmo" />
+  </a>
+  <a href="https://empirioapp.com/">
+    <img src="https://img.shields.io/badge/Empirio-Mobile_App-4ECDC4?style=for-the-badge" alt="Empirio" />
+  </a>
+  <a href="https://protocol-app.net/">
+    <img src="https://img.shields.io/badge/Protocol-Mobile_App-2D3436?style=for-the-badge" alt="Protocol" />
+  </a>
+</p>
+
+### BidUp
+
+[BidUp](https://bidup.store/) is my own startup, focused on building a modern and trustworthy auction marketplace.
+
+I work across:
+
+* Mobile application development
+* Product architecture
+* Backend and API integration
+* Payments and marketplace flows
+* App Store and Google Play releases
+* Product strategy and technical decisions
 
 ## Tech stack
 
@@ -87,6 +123,6 @@ I build mobile-first products using **React Native**, **Expo**, and **TypeScript
 
 <div align="center">
 
-### Building useful products, one release at a time.
+### Building mobile products from idea to production.
 
 </div>
