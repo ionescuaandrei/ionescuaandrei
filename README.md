@@ -2,9 +2,9 @@
 
 # Hi, I'm Andrei Ionescu 👋
 
-### Mobile Engineer · Startup Founder · Computer Engineering Student
+### Software Engineer(Web & Mobile)· Startup Founder · Computer Engineering Student
 
-I build mobile-first products using **React Native**, **Expo**, and **TypeScript**, with experience across product development, backend systems, cloud infrastructure, and mobile architecture.
+I build mobile-first products using **React Native**, **Expo**, **TypeScript**, **Django** & **NodeJS**, with experience across product development, backend systems, cloud infrastructure, and mobile architecture.
 
 <p>
   <a href="https://ionescuandrei.tech">
