@@ -1,0 +1,50 @@
+name: Profile images
+
+# Builds the generated images used in README.md (stats card, 90-day activity
+# graph, contribution snake) and publishes them to the `output` branch.
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-images
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Stats and activity cards
+        run: node scripts/stats.mjs ${{ github.repository_owner }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=#0a84ff&color_dots=#161b22,#1d3a6e,#2f5fb3,#5a8dee,#bf5af2
+            dist/snake-light.svg?color_snake=#0071e3&color_dots=#ebedf0,#cfe0fb,#8db8f5,#3d86ee,#8e44c9
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Update profile images
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
