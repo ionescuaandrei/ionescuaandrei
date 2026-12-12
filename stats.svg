@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-label="GitHub stats for ionescuaandrei">
+  <defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#64d2ff"/><stop offset="0.5" stop-color="#0a84ff"/><stop offset="1" stop-color="#bf5af2"/>
+  </linearGradient><clipPath id="barclip"><rect x="470" y="78" width="340" height="10" rx="5"/></clipPath></defs>
+  <style>
+    .t { font: 600 18px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f5f5f7; }
+    .num { font: 700 26px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f5f5f7; }
+    .lbl { font: 500 13px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f5f5f7; }
+    .dim { fill: #86868b; }
+    .cap { font: 500 12px -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #86868b; }
+    /* resting state is fully visible; the animation only plays *from* hidden */
+    .in { animation: in .8s ease-out both; }
+    @keyframes in { from { opacity: 0; transform: translateY(6px); } }
+  </style>
+  <rect width="860" height="250" rx="22" fill="#0b0b0f"/>
+  <rect x="0.5" y="0.5" width="859" height="249" rx="21.5" fill="none" stroke="#2c2c2e"/>
+  <text x="32" y="48" class="t">GitHub, in numbers</text>
+  <rect x="32" y="60" width="44" height="3" rx="1.5" fill="url(#accent)"/>
+  <g class="in" style="animation-delay:0ms"><text x="32" y="108" class="num">816</text><text x="32" y="126" class="cap">Contributions · last year</text></g><g class="in" style="animation-delay:90ms"><text x="232" y="108" class="num">805</text><text x="232" y="126" class="cap">Commits · last year</text></g><g class="in" style="animation-delay:180ms"><text x="32" y="158" class="num">6</text><text x="32" y="176" class="cap">Pull requests</text></g><g class="in" style="animation-delay:270ms"><text x="232" y="158" class="num">20 days</text><text x="232" y="176" class="cap">Longest streak</text></g><g class="in" style="animation-delay:360ms"><text x="32" y="208" class="num">6 days</text><text x="32" y="226" class="cap">Current streak</text></g><g class="in" style="animation-delay:450ms"><text x="232" y="208" class="num">30 · 7</text><text x="232" y="226" class="cap">Public repos · stars</text></g>
+  <text x="470" y="48" class="t">Top languages</text>
+  <g clip-path="url(#barclip)"><rect x="470.0" y="78" width="214.9" height="10" fill="#f1e05a"/><rect x="684.9" y="78" width="48.2" height="10" fill="#3178c6"/><rect x="733.2" y="78" width="29.1" height="10" fill="#e34c26"/><rect x="762.2" y="78" width="17.0" height="10" fill="#f34b7d"/><rect x="779.2" y="78" width="15.2" height="10" fill="#663399"/><rect x="794.4" y="78" width="5.3" height="10" fill="#555555"/></g>
+  <circle cx="475" cy="116" r="5" fill="#f1e05a"/>
+    <text x="488" y="120" class="lbl">JavaScript <tspan class="dim">63.2%</tspan></text><circle cx="650" cy="116" r="5" fill="#3178c6"/>
+    <text x="663" y="120" class="lbl">TypeScript <tspan class="dim">14.2%</tspan></text><circle cx="475" cy="148" r="5" fill="#e34c26"/>
+    <text x="488" y="152" class="lbl">HTML <tspan class="dim">8.5%</tspan></text><circle cx="650" cy="148" r="5" fill="#f34b7d"/>
+    <text x="663" y="152" class="lbl">C++ <tspan class="dim">5.0%</tspan></text><circle cx="475" cy="180" r="5" fill="#663399"/>
+    <text x="488" y="184" class="lbl">CSS <tspan class="dim">4.5%</tspan></text><circle cx="650" cy="180" r="5" fill="#555555"/>
+    <text x="663" y="184" class="lbl">C <tspan class="dim">1.6%</tspan></text>
+</svg>
